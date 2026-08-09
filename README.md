@@ -4,7 +4,7 @@ A small, vendor-neutral starter for building a retrieval-augmented operations as
 It combines hybrid search, allowlisted read-only tools, an OpenAI-compatible model client,
 and an OpenAI-style chat endpoint.
 
-> This branch is a clean-room implementation. It contains no code, data, documents,
+> This repository is a clean-room implementation. It contains no code, data, documents,
 > commands, assets, branding, infrastructure details, or Git history from any employer or
 > customer project.
 
@@ -83,13 +83,19 @@ Register a `ToolDefinition` in `build_default_tools`. Keep it read-only. A real 
 tool needs a separate approval workflow, strong identity, authorization, idempotency,
 argument validation, audit logs, and rollback procedures. See [SECURITY.md](SECURITY.md).
 
-## Public-release boundary
+## Clean-room scope
 
-This branch deliberately excludes organization-specific integrations, operational command
+This repository deliberately excludes organization-specific integrations, operational command
 catalogs, recovery manuals, deployment topology, private assets, and historical commits.
-Do not merge it into a proprietary branch. Publish it from its orphan history into a new
-repository only after an independent ownership and security review.
+It was published from an independent orphan history after ownership and security checks.
 
 ## License
 
-Apache-2.0. The license covers only the clean-room code in this branch.
+[Apache License 2.0](LICENSE)
+
+Copyright 2026 **Zeta4Lab**
+
+- Representative: Kangyou Choi
+- https://zeta4.net
+
+See [NOTICE](NOTICE) for attribution and clean-room scope details.

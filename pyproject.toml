@@ -8,8 +8,9 @@ version = "0.1.0"
 description = "A clean-room starter for retrieval-augmented operations assistants"
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "Apache-2.0" }
-authors = [{ name = "rag-ops-agent contributors" }]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Zeta4Lab" }]
 dependencies = [
   "fastapi>=0.115,<1",
   "openai>=1.60,<3",
